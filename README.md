@@ -10,13 +10,12 @@ I lead a DevOps team across planning, mentoring, architecture, and processes.
 
 ## Projects
 
-- **[Pine](https://github.com/batonogov/pine)** — a native macOS workspace for
-  developers running CLI coding agents across multiple projects: a cross-project
-  Agent Inbox, editor and terminal panes, LSP, and Git context. Zero Electron.
-  [Releases](https://github.com/batonogov/pine/releases) · `Swift` `SwiftUI` `AppKit`
+- **[terraform-provider-threexui](https://github.com/batonogov/terraform-provider-threexui)** —
+  a Terraform provider for [3x-ui](https://github.com/MHSanaei/3x-ui): manage
+  inbounds, clients, panel settings, cluster nodes, and Xray config as code.
+  GitOps for your VPN panel. `Go` `Terraform Plugin Framework`
 
-- **Terraform providers** — manage [3x-ui](https://github.com/batonogov/terraform-provider-threexui)
-  inbounds and clients, [Remnawave](https://github.com/batonogov/terraform-provider-remnawave)
+- **More Terraform providers** — [Remnawave](https://github.com/batonogov/terraform-provider-remnawave)
   users and nodes, and [Synology DSM](https://github.com/batonogov/terraform-provider-synology-dsm)
   users, shares, and certificates as code. `Go` `Terraform Plugin Framework`
 
@@ -24,9 +23,16 @@ I lead a DevOps team across planning, mentoring, architecture, and processes.
   probes Xray-core tunnels with real traffic and exposes per-tunnel availability
   and TTFB metrics to Prometheus. `Go` `Prometheus`
 
+- **[Pine](https://github.com/batonogov/pine)** — a native macOS workspace for
+  developers running CLI coding agents across multiple projects: a cross-project
+  Agent Inbox, editor and terminal panes, LSP, and Git context. Zero Electron.
+  Archived, read-only since November 2026 · `Swift` `SwiftUI` `AppKit`
+
 ## Upstream contributions
 
-I contribute fixes and improvements to the open-source projects I use.
+I contribute fixes and improvements to the open-source projects I use —
+recently [Cozystack](https://github.com/cozystack/cozystack),
+[Harbor](https://github.com/goharbor), SwiftTerm, and SeaweedFS.
 [Browse my merged upstream PRs](https://github.com/pulls?q=is%3Apr+author%3Abatonogov+is%3Amerged+-user%3Abatonogov).
 
 ## A bit of my story
@@ -51,7 +57,7 @@ Go · Python · Swift · Prometheus · Grafana · Vault · OpenBao · Proxmox ·
 
 ## Contact
 
-For infrastructure conversations, open-source collaboration, or Pine feedback:
+For infrastructure conversations or open-source collaboration:
 
 - Telegram: [@fedor_batonogov](https://t.me/fedor_batonogov)
 - Email: [fedor@batonogov.ru](mailto:fedor@batonogov.ru)
